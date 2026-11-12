@@ -1,16 +1,19 @@
 name: veille
-version: 1.0.0
-description: "Tools to check emails, domains, IPs, phone numbers, VAT numbers and IBANs for fraud and validity, through the Veille API."
+version: 1.1.0
+description: "Fraud and validity checks for Hermes: emails (with SMTP inbox check), domains, IPs (VPN, proxy, Tor), phone numbers, EU VAT numbers and IBANs, plus ECB exchange rates, through the Veille API."
 author: Veille
 license: MIT
 requires_hermes: ">=0.21.6"
 provides_tools:
   - veille_check_email
+  - veille_qualify_email
   - veille_check_domain
   - veille_check_ip
   - veille_check_phone
   - veille_check_vat
   - veille_check_iban
+  - veille_exchange_rates
+  - veille_usage
 provides_hooks: []
 provides_middleware: []
 requires_env:

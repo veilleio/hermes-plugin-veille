@@ -11,7 +11,7 @@ from agent.secret_scope import get_secret
 
 BASE_URL = "https://api.veille.io"
 KEY_ENV = "VEILLE_API_KEY"
-USER_AGENT = "hermes-plugin-veille/1.0.0"
+USER_AGENT = "hermes-plugin-veille/1.1.0"
 TIMEOUT_SECONDS = 60
 
 
