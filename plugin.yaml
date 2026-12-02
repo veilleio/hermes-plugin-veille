@@ -1,5 +1,5 @@
 name: veille
-version: 1.1.0
+version: 1.1.1
 description: "Fraud and validity checks for Hermes: emails (with SMTP inbox check), domains, IPs (VPN, proxy, Tor), phone numbers, EU VAT numbers and IBANs, plus ECB exchange rates, through the Veille API."
 author: Veille
 license: MIT

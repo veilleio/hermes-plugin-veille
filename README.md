@@ -85,7 +85,7 @@ Hermes  ──tool call──▶  plugin  ──GET /v1/...──▶  api.veille
 
 ## What it does on your machine
 
-- **Network:** calls `https://api.veille.io` only, with your `VEILLE_API_KEY`. Calls use credits on your Veille account. The values you check (emails, IPs, phone numbers…) are sent to Veille for the check.
+- **Network:** calls `https://api.veille.io` only, with your `VEILLE_API_KEY`. Calls use credits on your Veille account. The values you check (emails, IPs, phone numbers…) are sent to Veille for the check. A redirect to any other address is refused, so the key never leaves the API host.
 - **Credentials:** reads the key only through Hermes's secret scope. It stores nothing.
 - **Nothing else:** no files written, no processes started, no telemetry, no self-update. Standard library only, no dependencies.
 
